@@ -1,0 +1,62 @@
+[
+  {
+    "title": "IEEE Africa Research Paper Workshop",
+    "kind": "Research workshop",
+    "location": "Carnegie Mellon University Africa, Kigali",
+    "date": "2026-11-14",
+    "url": "https://www.ieeeafricaresearch.com/",
+    "image": "research-paper-workshop-group.jpg",
+    "imageAlt": "Workshop participants pose with red umbrellas at CMU-Africa",
+    "imageSource": "https://www.flickr.com/photos/ieeerwanda/55658170168/in/album-72177720336933297",
+    "galleryUrl": "https://flic.kr/s/aHBqjDbC9R",
+    "blurb": "Participants developed research questions, planned experiments and prepared posters to present their findings."
+  },
+  {
+    "title": "Charging Ahead: Making Sense of Rwanda’s EV Battery Interoperability Mandate",
+    "kind": "Young Professionals panel",
+    "location": "Digital Transformation Centre, Career Center, 7th Floor, Kigali",
+    "date": "2026-11-06",
+    "url": "https://events.vtools.ieee.org/m/587535",
+    "image": "charging-ahead.jpg",
+    "imageAlt": "Event photo from Charging Ahead: Making Sense of Rwanda’s EV Battery Interoperability Mandate",
+    "imageSource": "https://www.flickr.com/photos/ieeerwanda/55644877225/",
+    "galleryUrl": "https://www.flickr.com/photos/ieeerwanda/albums/72177720336780710/",
+    "blurb": "Panellists discussed what shared battery swapping could mean for electric motorcycle riders, operators and investors in Rwanda."
+  },
+  {
+    "title": "IEEE Rwanda Metaverse Workshop",
+    "kind": "Technical workshop",
+    "location": "Career Center Building, 7th Floor, Kigali",
+    "date": "2026-09-01",
+    "url": "https://events.vtools.ieee.org/m/571290",
+    "image": "metaverse.jpg",
+    "imageAlt": "Participants and presenters at the industrial metaverse workshop",
+    "imageSource": "https://www.flickr.com/photos/ieeerwanda/55509758915/",
+    "galleryUrl": "https://www.flickr.com/photos/ieeerwanda/albums/72177720335461977/",
+    "blurb": "Jeewika Ranaweera discussed industrial uses of the metaverse, digital inclusion and responsible innovation."
+  },
+  {
+    "title": "IEEE Industrial Visit to Zipline",
+    "kind": "Industry visit",
+    "location": "Zipline, Muhanga",
+    "date": "2026-08-14",
+    "url": "https://www.flickr.com/photos/ieeerwanda/albums/72177720335221964/",
+    "image": "zipline-visit.jpg",
+    "imageAlt": "Event photo from IEEE Industrial Visit to Zipline",
+    "imageSource": "https://www.flickr.com/photos/ieeerwanda/55474205621/",
+    "galleryUrl": "https://www.flickr.com/photos/ieeerwanda/albums/72177720335221964/",
+    "blurb": "Members of GRSS, IES and AESS visited Zipline in Muhanga to see the aircraft and software used to monitor deliveries."
+  },
+  {
+    "title": "Volkswagen Mobility Solutions Rwanda visit",
+    "kind": "Industry visit",
+    "location": "Volkswagen Mobility Solutions Rwanda",
+    "date": "2026-07-24",
+    "url": "https://events.vtools.ieee.org/m/565607",
+    "image": "volkswagen.jpg",
+    "imageAlt": "Participants arriving for the Volkswagen industrial visit",
+    "imageSource": "https://www.flickr.com/photos/ieeerwanda/55421033473/",
+    "galleryUrl": "https://www.flickr.com/photos/ieeerwanda/albums/72177720334873689/",
+    "blurb": "Students saw how vehicles are assembled and discussed engineering careers in the automotive industry."
+  }
+]
