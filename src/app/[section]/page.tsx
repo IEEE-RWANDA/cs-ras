@@ -33,7 +33,7 @@ const intros = {
   ],
   contact: [
     "Contact the chapter",
-    "For membership questions, volunteer enquiries or event proposals, contact the CS/RAS Joint Chapter through the IEEE Rwanda Subsection.",
+    "Message the joint chapter on LinkedIn to ask about membership, volunteer or propose an event.",
   ],
 };
 function About() {
@@ -182,8 +182,8 @@ function Team() {
           <>
             <p>
               To reach a specific officer,{" "}
-              <Link href="/contact">contact IEEE Rwanda</Link> and mention the
-              role and the CS/RAS Joint Chapter.
+              <Link href="/contact">contact the chapter</Link> and mention the
+              officer’s role.
             </p>
             <div className="roles">
               {roles.map(([title, body]) => (
@@ -321,11 +321,9 @@ function Contact() {
       <section className="section">
         <div className="wrap split">
           <div>
-            <h2>IEEE Rwanda Subsection</h2>
+            <h2>IEEE CS/RAS Rwanda Joint Chapter</h2>
             <p>
-              Start your message with “CS/RAS Rwanda” so the Subsection knows
-              which chapter you want to reach. Include your name and how we can
-              get back to you.
+              Select Message on our LinkedIn page and tell us how we can help.
             </p>
             <dl>
               <dt>Location</dt>
@@ -335,7 +333,7 @@ function Contact() {
                 <TextLink href={links.rwanda}>IEEE Rwanda</TextLink>
               </dd>
             </dl>
-            <Action href={links.social}>IEEE Rwanda on LinkedIn</Action>
+            <Action href={links.social}>Message us on LinkedIn</Action>
           </div>
           <div>
             <h2>Work with the chapter</h2>

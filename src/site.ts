@@ -7,7 +7,7 @@ export const pages = {
 };
 export const links = {
   rwanda: "https://r8.ieee.org/rwanda/",
-  social: "https://www.linkedin.com/company/ieeerwanda/",
+  social: "https://www.linkedin.com/showcase/ieee-csras-rwanda/",
   join: "https://www.ieee.org/membership/join/index.html",
   cs: "https://www.computer.org/",
   ras: "https://www.ieee-ras.org/",

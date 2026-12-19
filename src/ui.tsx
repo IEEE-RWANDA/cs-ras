@@ -92,7 +92,7 @@ export function Upcoming() {
   ) : (
     <div className="notice">
       <p>No upcoming CS/RAS events are listed yet.</p>
-      <TextLink href={links.social}>IEEE Rwanda on LinkedIn</TextLink>
+      <TextLink href={links.social}>IEEE CS/RAS Rwanda on LinkedIn</TextLink>
     </div>
   );
 }
